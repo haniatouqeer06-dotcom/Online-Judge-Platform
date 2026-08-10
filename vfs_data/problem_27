@@ -1,0 +1,1 @@
+27|3|First Non-Repeating Character|Given a string, print the first character that does not repeat, else '-'.|Length ≤ 100|swiss|w|aabbcc|-|abcd|a

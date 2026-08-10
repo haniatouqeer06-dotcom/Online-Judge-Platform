@@ -1,0 +1,1 @@
+19|2|Power Calculation|Given base b and exponent e (non-negative), compute b^e.|1 ≤ b ≤ 10, 0 ≤ e ≤ 10|2 3|8|5 0|1|10 2|100

@@ -1,0 +1,1 @@
+13|2|Palindrome Check|Given a string (lowercase letters), print 'yes' if palindrome, else 'no'.|1 ≤ length ≤ 100|madam|yes|hello|no|racecar|yes

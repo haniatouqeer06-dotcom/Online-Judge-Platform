@@ -1,0 +1,1 @@
+18|2|Second Largest|Given three integers, print the second largest.|-10^5 ≤ numbers ≤ 10^5|5 2 8|5|1 1 2|1|10 20 15|15

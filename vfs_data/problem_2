@@ -1,0 +1,1 @@
+2|1|Even or Odd|Given an integer n, print 'even' if n is even, else 'odd'.|-10^9 ≤ n ≤ 10^9|4|even|7|odd|0|even

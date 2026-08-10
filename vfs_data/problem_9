@@ -1,0 +1,1 @@
+9|1|Leap Year|Given a year, print 'leap' if it is a leap year, else 'not leap'.|1 ≤ year ≤ 9999|2000|leap|1900|not leap|2024|leap

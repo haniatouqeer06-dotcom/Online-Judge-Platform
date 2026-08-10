@@ -1,0 +1,1 @@
+7|1|Simple Interest|Given principal (P), rate (R), time (T) in years, print simple interest = P*R*T/100.|1 ≤ P,R,T ≤ 1000|100 5 2|10|500 10 3|150|2000 7 5|700

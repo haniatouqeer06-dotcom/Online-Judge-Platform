@@ -1,0 +1,1 @@
+26|3|Anagram Check|Given two strings, print 'yes' if they are anagrams, else 'no'.|Length ≤ 100, lowercase|listen silent|yes|hello world|no|ab ba|yes
